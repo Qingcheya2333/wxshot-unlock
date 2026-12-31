@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">微信截图解锁</string>
+    <string name="xposedmodule">true</string>
+    <string name="xposeddescription">解除微信 FLAG_SECURE 截图/录屏限制</string>
+    <string name="xposedminversion">93</string>
+    <string-array name="xposedscope">
+        <item>com.tencent.mm</item>
+    </string-array>
+</resources>
